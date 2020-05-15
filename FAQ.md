@@ -57,8 +57,9 @@ No.
 #### Is there a pre-mine?
 Yes.
 
-#### Is there an airdrop?
+#### Is there a current airdrop?
 There was one, currently no future Airdrops are announced.
+Current Information can be found [On the Webpage's Airdrop Section](https://www.mwc.mw/airdrop-info)
 
 #### Will there be a way to verify proof of payments?
 - You can attach receipts or order IDs through the slate that comes with every tx
