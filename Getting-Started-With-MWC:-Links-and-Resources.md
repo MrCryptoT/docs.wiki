@@ -1,3 +1,6 @@
+The best place to start gathering Information are the starter Guides. 
+If you are looking for something more specific there might be a detailed Guide for it or it might be listed somewhere else in the Wiki.
+
 ## MWC Starter Guides
 
 * [How to run a MWC node](how-to-run-a-MWC-node)
