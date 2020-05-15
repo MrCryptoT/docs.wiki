@@ -161,9 +161,5 @@ These are transaction fees. You get paid for including a transaction into a bloc
 
 #### I want to contribute. Where do I begin?
 That's great!
-* The [wiki documentation](https://github.com/mimblewimble/docs/wiki) can always use improvement. Anyone is free to just jump in and edit that directly.
-* We also have more [technical documentation](https://github.com/mimblewimble/MWC/tree/master/doc) that is not on the wiki. Here you can’t edit directly, but submit a pull request that is then peer reviewed before merged. A good place to start is to review the technical documentation [table of contents](https://github.com/mimblewimble/MWC/blob/master/doc/toc.md) and improve where you can.
-* If you want to get your hands dirty, you’re also free to just submit a PR to any area of the project, the list of [open issues tagged with "help wanted"](https://github.com/mimblewimble/MWC/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) is probably a good place to start. Also check that there are not any [open pull requests](https://github.com/mimblewimble/MWC/pulls) that conflict to avoid duplication of effort. 
-
-#### How can I understand what's currently being worked on?
-https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md
+* See [The Contributing File](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
+* If you want to get your hands dirty, you’re also free to just submit a PR to any area of the project, the list of [open issues tagged with "help wanted"](https://github.com/mwcproject/mwc-node/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) is probably a good place to start. Also check that there are not any [open pull requests](https://github.com/mwcproject/mwc-node/pulls) that conflict to avoid duplication of effort. 
