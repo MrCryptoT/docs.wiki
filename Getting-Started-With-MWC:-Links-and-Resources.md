@@ -1,8 +1,5 @@
-The best place to start gathering Information are the starter Guides. 
-For a quick refresher doing daily Tasks the detailed Guides might be quicker tho. 
-
 ## MWC Starter Guides
-If you are using the QT Wallet all you should need to get started is the How to Mine Guide.
+If you are using the QT Wallet all you should need to get started is an installed QT Wallet and the How to Mine Guide.
 * [How to mine MWC](how-to-mine-MWC)
 
 ## MWC Starter Guides (CLI Related)
@@ -10,7 +7,7 @@ If you are using the QT Wallet all you should need to get started is the How to 
 * [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
 
-## Detailed Guides for specific Actions: 
+## Detailed Guides: 
 
 ### Receiving Funds
 
