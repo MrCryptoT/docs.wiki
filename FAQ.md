@@ -166,6 +166,4 @@ That's great!
 * If you want to get your hands dirty, you’re also free to just submit a PR to any area of the project, the list of [open issues tagged with "help wanted"](https://github.com/mimblewimble/MWC/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) is probably a good place to start. Also check that there are not any [open pull requests](https://github.com/mimblewimble/MWC/pulls) that conflict to avoid duplication of effort. 
 
 #### How can I understand what's currently being worked on?
-* Look at the [open pull requests](https://github.com/mimblewimble/MWC/pulls).
-* There is a bi-weekly dev meeting every other Tuesday at 15:00 UTC (on odd-numbered weeks) on the `/dev` channel on Gitter. Feel free to listen in. Notes from these meetings are checked into [MWC-pm](https://github.com/mimblewimble/MWC-pm/tree/master/notes).
-* @yeastplume is publishing a [weekly progress update](https://forum.MWC.mw/t/yeastplume-progress-update-thread-may-sept-2018/361/13) of his work in the forum, usually on Fridays.
+https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md
