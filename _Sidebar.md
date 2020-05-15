@@ -11,10 +11,13 @@
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
     - [[Wallet REST API Guide|Wallet-API-Guide]]
     - [Building MWC](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
-- Technology
+
+**Technology**
     - [The MimbleWimble whitepaper](https://www.mwc.mw/whitepaper)
     - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
+
+**Misc**
 - [[FAQ|FAQ]]
 - [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
 - [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
@@ -25,14 +28,7 @@
 - [[Code coverage and metrics|Code-coverage-and-metrics]]
 - [[Code Reviews and Audits|Code-reviews-and-audits]]
 
-**Development**
-- [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
-
 **Mining**
 - [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
 
-**MWC Internals**
-- [[Block Header|Block-Header]] Data Structure
-- Detailed [validation logic](Validation-logic)
-- [P2P Protocol](P2P-Protocol)
