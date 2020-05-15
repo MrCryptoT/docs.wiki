@@ -26,8 +26,7 @@
 - [[Code Reviews and Audits|Code-reviews-and-audits]]
 
 **Development**
-- [Release planning](Release-planning)
-- [Roadmap](Roadmap)
+- [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
 
 **Mining**
 - [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
