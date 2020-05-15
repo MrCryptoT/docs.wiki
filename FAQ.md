@@ -38,7 +38,7 @@ https://github.com/mimblewimble/MWC/releases
 Check out the [Build Docs](https://github.com/mimblewimble/MWC/blob/master/doc/build.md).
 
 #### Where can I find MWC wallets?
-See this rolling list of [community created wallets](https://github.com/mimblewimble/docs/wiki/Community-projects#wallets).
+See the [official Webpage's Download Section](https://www.mwc.mw/downloads).
 
 ## Money and Monetary Supply
 
@@ -55,10 +55,10 @@ No.
 No.
 
 #### Is there a pre-mine?
-No.
+Yes.
 
 #### Is there an airdrop?
-No.
+There was one, currently no future Airdrops are announced.
 
 #### Will there be a way to verify proof of payments?
 - You can attach receipts or order IDs through the slate that comes with every tx
@@ -73,15 +73,6 @@ No.
 #### How does mining work?
 - https://github.com/mimblewimble/docs/wiki/how-to-mine-MWC
 - https://forum.MWC.mw/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732
-
-### I’m running a MWC node, it seems like I’m synced, but I’m not mining anything, why is that?
-You need to clone, build, and run [MWC-miner](https://github.com/mimblewimble/MWC-miner) separately from your [MWC](https://github.com/mimblewimble/MWC) node in order to mine.
-
-### Can I just run MWC-miner?
-You need to run both the MWC node and MWC-miner. Alternatively, you can point your miner to someone else’s node (if they’ve made the stratum server publicly available), but this also means that they will receive the block rewards.
-
-### My miner is stuck. I'm getting "missing field job_id" or "Starting miner awaiting first graph time…" message.
-This is a known issue that has been fixed. Please rebuild both MWC node and MWC-miner from master and try again.
 
 ### Is there a miner that works for Windows?
 There are multiple ones, some of which Include: 
@@ -98,7 +89,7 @@ Yes, most Mining Software supports this.
 Yes there are multiple pools availlable, see [availlable Pools](https://www.mwc.mw/miners) on the Webpage.
 
 ### What's the minimum memory requirement to mine with a GPU?
-GrinGoldMiner has been confirmed to work with 8GB currently. The aim is to bring the minimum requirement down to 4GB prior to Mainnet launch.
+GrinGoldMiner has been confirmed to work with 8GB currently. 
 
 ### What's best to mine Cuckoo Cycle with, CPU or GPU?
 GPU will beat CPU in general.
@@ -115,10 +106,7 @@ Yes, measured as the number of nodes of the graph you find that single 42-cycle 
 ### What’s the minimum graph size in order for my share to be accepted as a valid block?
 The minimum size is currently 2^30, or cuckoo30. Solutions in graphs with larger nodes than the minimum threshold are also accepted. In the future, this threshold might be increased via soft forks.
 
-### MWC-miner tells me “Solution Accepted”, it’s listed as accepted in the MWC node, but why have I still not received any block rewards?
-The miner sends any valid cuckoo solution to the MWC node. A share will be accepted even if it is of higher difficulty than the network difficulty. A share is not a block.
-
-### I don’t get it, why does MWC-miner submit shares to the MWC node that are below what's accepted?
+### I don’t get it, why does my Miner Software submit shares to the MWC node that are below what's accepted?
 Mining pools will use the number of shares to estimate your graph rate and thus your payout. 
 
 ### What does GPS in mining mean, i.e. 1 GPS? 
@@ -168,15 +156,6 @@ These are transaction fees. You get paid for including a transaction into a bloc
 
 
 ## Privacy and Security
-
-#### How does MWC compare to other privacy-preserving zero-knowledge blockchains like Zcash?
-https://github.com/mimblewimble/MWC/wiki/MWC-and-MimbleWimble-vs-ZCash
-
-#### Is MWC quantum safe? 
-See [this](https://forum.MWC.mw/t/tx-graph-confidentiality/1260/6) conversation.
-
-#### Where can I learn more about the privacy-preserving properties of MWC?
-See the [privacy primer](https://github.com/mimblewimble/docs/wiki/MWC-Privacy-Primer)
 
 ## Contributing
 
