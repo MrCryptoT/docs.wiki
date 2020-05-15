@@ -2,7 +2,7 @@
 
 - [[Getting Started|Getting-Started-With-MWC:-Links-and-Resources]]
     - [[How to run a MWC Node|How-to-run-a-MWC-node]]
-    - [[(draft) How to run a MWC Node (Windows)| (draft) How to run a MWC Node (Windows)]]
+    - [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
     - [[How to use the MWC Wallet|How-to-use-the-MWC-wallet]]
     - [[How to mine MWC|How-to-mine-MWC]]
     - [[Detailed Guides for specific Actions|Detailed-Guides-for-specific-Actions]]
@@ -10,18 +10,18 @@
     - [[Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
     - [[Wallet REST API Guide|Wallet-API-Guide]]
-    - [Building MWC](https://github.com/mimblewimble/MWC/blob/master/doc/build.md)
+    - [Building MWC](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
 - [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
     - [[The MimbleWimble whitepaper|MimbleWimble-Origin]]
     - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
-    - [MWC & MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
+    - [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
 - [[FAQ|FAQ]]
-- [Planned releases (Roadmap)](https://github.com/mimblewimble/MWC/milestones)
-- [Code of Conduct](https://github.com/mimblewimble/MWC/blob/master/CODE_OF_CONDUCT.md)
+- [Planned releases (Roadmap)](https://github.com/mwcproject/mwc-node/milestones)
+- [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
 
 **Contributing**
-- [Contributing Guide](https://github.com/mimblewimble/MWC/blob/master/CONTRIBUTING.md)
-- [Code Structure](https://github.com/mimblewimble/MWC/blob/master/doc/code_structure.md)
+- [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
+- [Code Structure](https://github.com/mwcproject/mwc-node/blob/master/doc/code_structure.md)
 - [[Code coverage and metrics|Code-coverage-and-metrics]]
 - [[Code Reviews and Audits|Code-reviews-and-audits]]
 - [[Adding repos to /mimblewimble | Adding-repos-to--mimblewimble]]
@@ -31,11 +31,8 @@
 - [Roadmap](Roadmap)
 
 **Mining**
-- [[Miners|Community-projects#miners]]
-- [[Pools|Community-projects#mining-pools]]
 - [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
-- [[Mining stats|GPU-Mining-Stats]]
 
 **Infrastructure**
 - [[Build & run automation|Build-and-run-automation]]
@@ -50,14 +47,9 @@
 
 **R&D**
 - [[Privacy Primer|MWC-Privacy-Primer]]
-- [MWC vs ZCash](https://github.com/mimblewimble/MWC/wiki/MWC-and-MimbleWimble-vs-ZCash)
+- [MWC vs ZCash](https://github.com/mwcproject/mwc-node/wiki/MWC-and-MimbleWimble-vs-ZCash)
 - [[Design discussions|Design-discussions]]
-- [MWC Open Research Problems](https://github.com/mimblewimble/docs/wiki/MWC-Open-Research-Problems)
-
-**MWC Governance**
-- [[Monetary Policy|Monetary-Policy]]
-- [[Regarding Foundations|Regarding-Foundations]]
-- [[No this, no that|No-this,-no-that]]
+- [MWC Open Research Problems](https://github.com/mwcproject/docs/wiki/MWC-Open-Research-Problems)
 
 **Risk Management**
 - [[Intro/overview|Introduction-to-Risk-Management-for-MWC]]
