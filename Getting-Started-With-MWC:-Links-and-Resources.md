@@ -4,7 +4,7 @@
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
 * [How to mine MWC](how-to-mine-MWC)
 
-Detailed Guides for specific Actions: 
+## Detailed Guides for specific Actions: 
 
 ### Receiving Funds
 
