@@ -9,7 +9,7 @@ If you are looking for something more specific there might be a detailed Guide f
 * [How to mine MWC](how-to-mine-MWC)
 
 
-## More In-Depth Information
+## More Information
 
 * [Detailed Guides for specific Actions](Detailed-Guides-for-specific-Actions)
 * [Wallet User Guide](wallet-user-guide)
