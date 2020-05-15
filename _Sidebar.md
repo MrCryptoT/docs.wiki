@@ -12,7 +12,7 @@
     - [[Wallet REST API Guide|Wallet-API-Guide]]
     - [Building MWC](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
 - [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
-    - [[The MimbleWimble whitepaper|MimbleWimble-Origin]]
+    - [The MimbleWimble whitepaper](https://www.mwc.mw/whitepaper)
     - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
 - [[FAQ|FAQ]]
