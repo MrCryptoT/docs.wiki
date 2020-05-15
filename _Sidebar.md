@@ -10,6 +10,18 @@
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
     - [[Wallet REST API Guide|Wallet-API-Guide]]
     - [Building MWC](https://github.com/mimblewimble/MWC/blob/master/doc/build.md)
+- Detailed Guides for specific Actions: 
+    - [[Receive over HTTP (NGrok) using the QT Wallet](guides/receive_http_ngrok_qt-wallet.md)
+    - [[Receive over HTTP (Port Forwarding) using the QT Wallet](guides/receive_http_port_forwarding_qt-wallet.md)
+    - [[Receive over HTTP (NGrok) using the CLI Wallet](guides/receive_http_ngrok_cli-wallet.md)
+    - [[Receive over Files using the QT Wallet](guides/receive_file_qt-wallet.md)
+    - [[Receive over Files using the CLI Wallet](guides/receive_file_cli-wallet.md)
+    - [[Receive over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+    - [[Send over HTTP using the QT Wallet](guides/send_http_qt-wallet.md)
+    - [[Send over HTTP using the CLI Wallet](guides/send_http_cli-wallet.md)
+    - [[Send over Files using the QT Wallet](guides/send_file_qt-wallet.md)
+    - [[Send over Files using the CLI Wallet](guides/send_file_cli-wallet.md)
+    - [[Send over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 - [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
     - [[The MimbleWimble whitepaper|MimbleWimble-Origin]]
     - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
@@ -32,14 +44,14 @@
 **Mining**
 - [[Miners|Community-projects#miners]]
 - [[Pools|Community-projects#mining-pools]]
-- [Proof Of Work](https://github.com/mimblewimble/MWC/blob/master/doc/pow/pow.md)
+- [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
 - [[Mining stats|GPU-Mining-Stats]]
 
 **Infrastructure**
 - [[Build & run automation|Build-and-run-automation]]
 - [[Run a node on Google Cloud for free|How-to:-Run-a-MWC-node-on-Google-Cloud-for-free]]
-    - [[simple version | https://github.com/mimblewimble/docs/wiki/Spin-up-and-sync-a-MWC-node-in-~10min]]
+    - [[simple version | https://github.com/mwcproject/docs/wiki/Spin-up-and-sync-a-MWC-node-in-~10min]]
 - [[Troubleshooting|Troubleshooting]]
 - [[Event Hooks| Event hooks]]
 
