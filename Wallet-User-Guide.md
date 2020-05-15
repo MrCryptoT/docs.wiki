@@ -1,5 +1,6 @@
 # MWC Wallet User Guide
 
+This Document is detailed documentation for the MWC CLI Wallet, for more specific Userguides check the "Guides" Sidebar on the right!
 The information on this page is current as of release v3.2.1
 
 - [General Information](#general-information)
