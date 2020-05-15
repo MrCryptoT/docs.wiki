@@ -1,11 +1,9 @@
 **Basics**
-
 - [[Getting Started|Getting-Started-With-MWC:-Links-and-Resources]]
     - [[How to run a MWC Node|How-to-run-a-MWC-node]]
     - [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
     - [[How to use the MWC Wallet|How-to-use-the-MWC-wallet]]
     - [[How to mine|How-to-mine-MWC]]
-
 - User Documentation
     - [[Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
