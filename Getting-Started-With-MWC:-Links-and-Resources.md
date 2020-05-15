@@ -4,12 +4,14 @@ If you are looking for something more specific there might be a detailed Guide f
 ## MWC Starter Guides
 
 * [How to run a MWC node](how-to-run-a-MWC-node)
+* [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
 * [How to mine MWC](how-to-mine-MWC)
-* [Detailed Guides for specific Actions](Detailed-Guides-for-specific-Actions)
+
 
 ## More In-Depth Information
 
+* [Detailed Guides for specific Actions](Detailed-Guides-for-specific-Actions)
 * [Wallet User Guide](wallet-user-guide)
 * [Introduction to MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
 
