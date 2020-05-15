@@ -5,7 +5,7 @@
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
 
 **Technology**
- - [The MimbleWimble whitepaper](https://www.mwc.mw/whitepaper)
+ - [MWC Whitepaper](https://www.mwc.mw/whitepaper)
  - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
  - [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
  - [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
