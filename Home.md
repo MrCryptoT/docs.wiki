@@ -1,0 +1,48 @@
+# Welcome to the MWC Wiki!
+
+# MWC
+
+MWC is an in-progress implementation of the MimbleWimble protocol. Many characteristics are still undefined but the following constitutes the first set of choices:
+
+Here's an overview:
+
+  * Clean and minimal implementation, and aiming to stay as such.
+  * Follows the MimbleWimble protocol, which provides great anonymity and scaling characteristics.
+  * Cuckoo Cycle proof of work in two variants named Cuckaroo (ASIC-resistant) and Cuckatoo (ASIC-targeted).
+  * Relatively fast block time: one minute.
+  * Fixed block reward over time with a decreasing dilution.
+  * Transaction fees are based on the number of Outputs created/destroyed and total transaction size.
+  * Smooth curve for difficulty adjustments.
+
+To learn more, read our [introduction to MimbleWimble and MWC](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md) or check out the [FAQ](https://github.com/mimblewimble/docs/wiki/FAQ).
+
+## Contributing
+
+To get involved, read our [contributing docs](https://github.com/mimblewimble/mwc-node/blob/master/CONTRIBUTING.md).
+
+To build and try out MWC, see the [Build Doc](https://github.com/mimblewimble/mwc-node/blob/master/doc/build.md).
+
+## Find us
+
+Check out our website:
+* [Website](https://MWC.mw/)
+
+Follow us on Twitter:
+* [MWC Council account](https://twitter.com/MWCcouncil)
+MimbleWimble/MWC.
+
+## Philosophy
+
+MWC likes itself small and easy on the eyes. It wants to be inclusive and welcoming for all walks of life, without judgement. MWC is terribly ambitious, but not at the detriment of others, rather to further us all. It may have strong opinions to stay in line with its objectives, which doesn't mean disrespect of others' ideas.
+
+We believe in pull requests, data, and scientific research. We do not believe in unfounded beliefs.
+
+## Credits
+
+Tom Elvis Jedusor for the first formulation of MimbleWimble.
+
+Ignotus Peverell for the starting of MWC project and turning the MimbleWimble paper into real.
+
+Andrew Poelstra for his related work and improvements.
+
+John Tromp for the Cuckoo Cycle proof of work.
