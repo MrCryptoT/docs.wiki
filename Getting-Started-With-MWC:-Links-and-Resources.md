@@ -3,7 +3,7 @@
 * [How to run a MWC node](how-to-run-a-MWC-node)
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
 * [How to mine MWC](how-to-mine-MWC)
-* Detailed Guides for specific Actions: (Detailed-Guides-for-specific-Actions:)
+* [Detailed Guides for specific Actions](Detailed-Guides-for-specific-Actions)
 
 ## More In-Depth Information
 
