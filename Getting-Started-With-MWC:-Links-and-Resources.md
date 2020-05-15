@@ -51,7 +51,7 @@ If you are using the QT Wallet all you should need to get started is an installe
 
 ## More Information
 
-* [Wallet User Guide](wallet-user-guide)
+* [Wallet User Guide/Full Documentation](wallet-user-guide)
 * [Introduction to MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
 
 ## Support
