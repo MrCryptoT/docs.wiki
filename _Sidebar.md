@@ -3,7 +3,7 @@
     - [[How to run a MWC Node|How-to-run-a-MWC-node]]
     - [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
     - [[How to use the MWC CLI Wallet|How-to-use-the-MWC-wallet]]
-    - [How to mine]|(https://www.mwc.mw/miners)
+    - [How to mine](https://www.mwc.mw/miners)
 - User Documentation
     - [[Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
