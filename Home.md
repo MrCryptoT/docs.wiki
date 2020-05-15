@@ -14,22 +14,22 @@ Here's an overview:
   * Transaction fees are based on the number of Outputs created/destroyed and total transaction size.
   * Smooth curve for difficulty adjustments.
 
-To learn more, read our [introduction to MimbleWimble and MWC](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md) or check out the [FAQ](https://github.com/mimblewimble/docs/wiki/FAQ).
+To learn more, read our [introduction to MimbleWimble and MWC]
+(https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md) or check out the [FAQ](https://github.com/mwcproject/docs/wiki/FAQ).
 
 ## Contributing
 
-To get involved, read our [contributing docs](https://github.com/mimblewimble/mwc-node/blob/master/CONTRIBUTING.md).
+To get involved, read our [contributing docs](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md).
 
-To build and try out MWC, see the [Build Doc](https://github.com/mimblewimble/mwc-node/blob/master/doc/build.md).
+To build and try out MWC, see the [Build Doc](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md).
 
 ## Find us
 
 Check out our website:
-* [Website](https://MWC.mw/)
+* [Website](https://mwc.mw/)
 
 Follow us on Twitter:
-* [MWC Council account](https://twitter.com/MWCcouncil)
-MimbleWimble/MWC.
+* [MWC account](https://twitter.com/M_W_Coin)
 
 ## Philosophy
 
