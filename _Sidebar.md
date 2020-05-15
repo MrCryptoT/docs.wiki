@@ -54,13 +54,6 @@
 - [[Design discussions|Design-discussions]]
 - [MWC Open Research Problems](https://github.com/mimblewimble/docs/wiki/MWC-Open-Research-Problems)
 
-**MWC Community**
-- [[Community Projects|Community-projects]]
-- [[News, Channels, Communities|News-and-Channels]]
-- [[Events|Events]]
-- [[Newsletter Updates|Proof-of-Work-Newsletter-updates]]
-- [[Chinese Newsletter Updates|MWC-Chinese-Newsletter-Update]]
-
 **MWC Governance**
 - [[Monetary Policy|Monetary-Policy]]
 - [[Regarding Foundations|Regarding-Foundations]]
