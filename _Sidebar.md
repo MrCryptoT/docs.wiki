@@ -11,12 +11,12 @@
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
     - [[Wallet REST API Guide|Wallet-API-Guide]]
     - [Building MWC](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
-- [[MimbleWimble|A-Brief-History-of-MimbleWimble-White-Paper]]
+- Technology
     - [The MimbleWimble whitepaper](https://www.mwc.mw/whitepaper)
     - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
     - [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
 - [[FAQ|FAQ]]
-- [Planned releases (Roadmap)](https://github.com/mwcproject/mwc-node/milestones)
+- [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
 - [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
 
 **Contributing**
@@ -32,18 +32,6 @@
 **Mining**
 - [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
-
-**R&D**
-- [[Privacy Primer|MWC-Privacy-Primer]]
-- [MWC vs ZCash](https://github.com/mwcproject/mwc-node/wiki/MWC-and-MimbleWimble-vs-ZCash)
-- [[Design discussions|Design-discussions]]
-- [MWC Open Research Problems](https://github.com/mwcproject/docs/wiki/MWC-Open-Research-Problems)
-
-**Risk Management**
-- [[Intro/overview|Introduction-to-Risk-Management-for-MWC]]
-- [[Risk Identification|risk-identification]]
-- [[Risk Brainstorming|risk-brainstorming]]
-- [[Regarding Risk Management (old)|Regarding-Risk-Management]]
 
 **MWC Internals**
 - [[Block Header|Block-Header]] Data Structure
