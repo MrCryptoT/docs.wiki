@@ -29,7 +29,7 @@ Follow us on Twitter:
 * [MWC account](https://twitter.com/M_W_Coin)
 
 Join us on Discord:
-* [Discord](https://discord.gg/n5dZaty
+* [Discord](https://discord.gg/n5dZaty)
 
 ## Philosophy
 
