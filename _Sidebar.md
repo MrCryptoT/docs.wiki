@@ -1,10 +1,6 @@
 **Basics**
 - [[Getting Started|Getting-Started-With-MWC:-Links-and-Resources]]
-    - [[How to run a MWC Node|How-to-run-a-MWC-node]]
-    - [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
-    - [[How to use the MWC CLI Wallet|How-to-use-the-MWC-wallet]]
-    - [How to mine](https://www.mwc.mw/miners)
-- Documentation
+- Detailed Documentation
     - [[Full Wallet Documentation|Wallet-User-Guide]]
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
 
@@ -12,16 +8,14 @@
  - [The MimbleWimble whitepaper](https://www.mwc.mw/whitepaper)
  - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
  - [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
-
-**Misc**
-- [[FAQ|FAQ]]
-- [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
-- [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
+ - [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
+ - [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
+ - [Cuckoo](https://github.com/tromp/cuckoo)
 
 **Contributing**
 - [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
 - [Code Structure](https://github.com/mwcproject/mwc-node/blob/master/doc/code_structure.md)
+- [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
 
-**Mining**
-- [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
-- [Cuckoo](https://github.com/tromp/cuckoo)
+**Misc**
+- [[FAQ|FAQ]]
