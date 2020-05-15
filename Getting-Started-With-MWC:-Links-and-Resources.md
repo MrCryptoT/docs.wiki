@@ -6,6 +6,7 @@ If you are using the QT Wallet all you should need to get started is an installe
 * [How to run a MWC Node](how-to-run-a-MWC-Node)
 * [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
+* [Wallet User Guide/Full Documentation](wallet-user-guide)
 
 ## Detailed Guides: 
 
@@ -51,7 +52,6 @@ If you are using the QT Wallet all you should need to get started is an installe
 
 ## More Information
 
-* [Wallet User Guide/Full Documentation](wallet-user-guide)
 * [Introduction to MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
 
 ## Support
