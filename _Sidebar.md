@@ -69,9 +69,3 @@
 - [[Block Header|Block-Header]] Data Structure
 - Detailed [validation logic](Validation-logic)
 - [P2P Protocol](P2P-Protocol)
-
-**Misc**
-- [[Glossary|Jargon-file-and-glossary]]
-- [[Resources|Resources]]
-- [[Release history|Release-history]]
-- [Table Of Contents](https://github.com/mimblewimble/MWC/blob/master/doc/table_of_contents_.md)
