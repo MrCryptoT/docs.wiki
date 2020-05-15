@@ -25,8 +25,6 @@
 **Contributing**
 - [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
 - [Code Structure](https://github.com/mwcproject/mwc-node/blob/master/doc/code_structure.md)
-- [[Code coverage and metrics|Code-coverage-and-metrics]]
-- [[Code Reviews and Audits|Code-reviews-and-audits]]
 
 **Mining**
 - [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
