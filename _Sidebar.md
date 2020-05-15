@@ -13,9 +13,9 @@
     - [Building MWC](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
 
 **Technology**
-    - [The MimbleWimble whitepaper](https://www.mwc.mw/whitepaper)
-    - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
-    - [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
+ - [The MimbleWimble whitepaper](https://www.mwc.mw/whitepaper)
+ - [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
+ - [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
 
 **Misc**
 - [[FAQ|FAQ]]
