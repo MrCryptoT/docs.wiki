@@ -45,14 +45,11 @@ If you are using the QT Wallet all you should need to get started is an installe
 * [Build, Configuring, and Running the Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
 * [Solomining Setup](https://www.mwc.mw/mimble-wimble-coin-articles/how-to-solo-mine-the-mimblewimblecoin)
 
-## Exchange Recommendations
-
-* [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
-
 
 ## More Information
 
 * [Introduction to MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
+* [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
 
 ## Support
 
