@@ -5,9 +5,9 @@
     - [[How to use the MWC CLI Wallet|How-to-use-the-MWC-wallet]]
     - [How to mine](https://www.mwc.mw/miners)
 - User Documentation
-    - [[Wallet User Guide|Wallet-User-Guide]]
+    - [[CLI Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
-    - [[Detailed Guides|Detailed-Guides-for-specific-Actions]]
+    - [[Detailed/Further Guides|Detailed-Guides-for-specific-Actions]]
 
 **Technology**
  - [The MimbleWimble whitepaper](https://www.mwc.mw/whitepaper)
