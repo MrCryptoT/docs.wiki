@@ -7,7 +7,6 @@
 - User Documentation
     - [[Wallet User Guide|Wallet-User-Guide]]
     - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
-    - [Building MWC](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
     - [[Detailed Guides|Detailed-Guides-for-specific-Actions]]
 
 **Technology**
