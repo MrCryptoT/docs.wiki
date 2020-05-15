@@ -33,17 +33,6 @@
 - [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
 - [Cuckoo](https://github.com/tromp/cuckoo)
 
-**Infrastructure**
-- [[Build & run automation|Build-and-run-automation]]
-- [[Run a node on Google Cloud for free|How-to:-Run-a-MWC-node-on-Google-Cloud-for-free]]
-    - [[simple version | https://github.com/mwcproject/docs/wiki/Spin-up-and-sync-a-MWC-node-in-~10min]]
-- [[Troubleshooting|Troubleshooting]]
-- [[Event Hooks| Event hooks]]
-
-**Exchange integrations**
-- [[General Exchange FAQ|Exchange-FAQ]]
-- [[Questions, Exchange A|Exchange-A-Questions]]
-
 **R&D**
 - [[Privacy Primer|MWC-Privacy-Primer]]
 - [MWC vs ZCash](https://github.com/mwcproject/mwc-node/wiki/MWC-and-MimbleWimble-vs-ZCash)
