@@ -28,6 +28,9 @@ Check out our website:
 Follow us on Twitter:
 * [MWC account](https://twitter.com/M_W_Coin)
 
+Join us on Discord:
+* [Discord](https://discord.gg/n5dZaty
+
 ## Philosophy
 
 MWC likes itself small and easy on the eyes. It wants to be inclusive and welcoming for all walks of life, without judgement. MWC is terribly ambitious, but not at the detriment of others, rather to further us all. It may have strong opinions to stay in line with its objectives, which doesn't mean disrespect of others' ideas.
