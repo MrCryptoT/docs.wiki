@@ -1,5 +1,5 @@
 # Welcome to the MWC Wiki!
-If you are new here, check the [how to get started](Getting-Started-With-MWC%3A-Links-and-Resources) Page it contains many helpfull Guides! 
+If you are new here, check the [how to get started](Getting-Started-With-MWC%3A-Links-and-Resources) Page ir the Table of Navigation on the right Side! 
 
 # MWC
 
