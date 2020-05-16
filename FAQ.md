@@ -31,8 +31,8 @@ Very well on the storage layer thanks to transaction cut-through! Slightly bette
 
 ## How do I try MWC?
 
-#### Download the MWC binary
-https://github.com/mimblewimble/MWC/releases
+#### Download the QT Wallet
+https://github.com/mwcproject/mwc-qt-wallet/releases
 
 #### Where can I build MWC myself?
 Check out the [Build Docs](https://github.com/mimblewimble/MWC/blob/master/doc/build.md).
@@ -65,12 +65,10 @@ Current Information can be found [On the Webpage's Airdrop Section](https://www.
 ## Mining
 
 #### What are the requirements for mining?
-- A GPU with >3.7 GB of very fast DRAM is the best bet, like the 1080TI. But don't invest MWC-specific equipment yet! There's not even a final beta released, and much can still change.
-- https://forum.MWC.mw/t/best-gpu-for-mining-MWC/1654/2
+- A GPU with >8 GB of very fast DRAM is the best bet, like the 1080TI. A perfect C31 Solver would have access to 20 GB of Ram according to Looliedieb, through creative tricks GPU's with >8GB Ram can mine C31 with good Fidelity.
 
 #### How does mining work?
-- https://github.com/mimblewimble/docs/wiki/how-to-mine-MWC
-- https://forum.MWC.mw/t/what-to-mine-choosing-between-cuckatoo31-and-cuckaroo29/1732
+- https://github.com/mwcproject/docs/wiki/how-to-mine-MWC
 
 ### Is there a miner that works for Windows?
 There are multiple ones, some of which Include: 
