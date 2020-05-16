@@ -7,7 +7,7 @@ A blockchain protocol that provides privacy and scalability gains by verifying t
 A lightweight implementation of the [MimbleWimble](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.txt) protocol.
 
 #### How is MWC similar to Bitcoin?
-Both are output-based and use a PoW consensus model. Check out [MWCfor Bitcoiners](https://github.com/mwcproject/mwc-node/blob/master/doc/MWC4bitcoiners.md) for more info.
+Both are output-based and use a PoW consensus model with a fixxed Supply Cap. 
 
 ### Could MWC ever support or make use of... ☑ Probably, or ☐ Probably not
 - ☑ Contracts
