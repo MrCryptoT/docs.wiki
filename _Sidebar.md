@@ -7,6 +7,7 @@
 
 <details>
   <summary>Sending Guides</summary>
+
 * [Send over HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
 * [Send over HTTP using the CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
 * [Send over Files using the QT Wallet](Send-via-File-using-the-QT-Wallet)
@@ -16,6 +17,7 @@
 
 <details>
   <summary>Receiving Guides</summary>
+
 * [Receive over HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
 * [Receive over HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
 * [Receive over HTTP (NGrok) using the CLI Wallet](Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
