@@ -1,7 +1,7 @@
 **Basics**
 ### [[Getting Started|Getting-Started-With-MWC:-Links-and-Resources]]
 <details>
-  <summary>**Sending Guides**</summary>
+  <summary>Sending Guides</summary>
 
 * [Send over HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
 * [Send over HTTP using the CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
@@ -11,7 +11,7 @@
 </details>
 
 <details>
-  <summary>**Receiving Guides**</summary>
+  <summary>Receiving Guides</summary>
 
 * [Receive over HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
 * [Receive over HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
@@ -23,7 +23,7 @@
 
 
 <details>
-  <summary>**Detailed Documentation**</summary>
+  <summary>Detailed Documentation</summary>
 
 * [[Full Wallet Documentation|Wallet-User-Guide]]
 * [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
@@ -31,7 +31,7 @@
 
 
 <details>
-  <summary>**Technology**</summary>
+  <summary>Technology</summary>
 
 * [MWC Whitepaper](https://github.com/mwcproject/docs/blob/master/whitepaper.pdf)
 * [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
@@ -42,7 +42,7 @@
 </details>
 
 
-**Contributing**
+Contributing
 - [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
 - [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
 
