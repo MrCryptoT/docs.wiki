@@ -27,12 +27,12 @@ If you are using the QT Wallet the relevant detailed Guides are all you should n
 * [Send over Files using the CLI Wallet](https://github.com/mwcproject/docs/blob/master/guides/send_file_cli-wallet.md)
 * [Send over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 
-## Restore from Seed / Troubleshooting
+### Restore from Seed / Troubleshooting
 
 * [Restore a QT Wallet from Seed](guides/restore_from_seed_qt-wallet.md)
 * [Restore a CLI Wallet from Seed](guides/restore_from_seed_cli-wallet.md)
 
-## Managing Funds
+### Managing Funds
 
 * [Create/Manage Instances QT Wallet](guides/create_Instance_qt-wallet.md)
 * [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
@@ -40,18 +40,18 @@ If you are using the QT Wallet the relevant detailed Guides are all you should n
 * [Lock Outputs to prevent spending](guides/manage_locked_funds.md)
 
 
-## Node Management
+### Node Management
 
 * [Build, Configuring, and Running the Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
 * [Solomining Setup](https://www.mwc.mw/mimble-wimble-coin-articles/how-to-solo-mine-the-mimblewimblecoin)
 
 
-## More Information
+### More Information
 
 * [Introduction to MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
 * [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
 
-## Support
+### Support
 
 (Be respectful)
 
