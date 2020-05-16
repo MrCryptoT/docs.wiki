@@ -1,12 +1,12 @@
 ## Get started
-If you are using the QT Wallet all you should need to get started is an installed QT Wallet and the How to Mine Guide.
-* [How to mine MWC](how-to-mine-MWC)
+If you are using the QT Wallet the relevant detailed Guides are all you should need to get started.
 
 ## Starter Guides (CLI Related)
 * [How to run a MWC Node](how-to-run-a-MWC-Node)
 * [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
 * [Wallet User Guide/Full Documentation](wallet-user-guide)
+* [How to mine MWC](how-to-mine-MWC)
 
 ## Detailed Guides: 
 
