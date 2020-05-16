@@ -42,7 +42,7 @@ We believe in pull requests, data, and scientific research. We do not believe in
 
 Tom Elvis Jedusor for the first formulation of MimbleWimble.
 
-Ignotus Peverell for the starting of MWC project and turning the MimbleWimble paper into real.
+Ignotus Peverell for starting the Grin project.
 
 Andrew Poelstra for his related work and improvements.
 
