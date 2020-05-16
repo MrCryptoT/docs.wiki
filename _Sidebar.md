@@ -1,4 +1,3 @@
-**Basics**
 ### [[Getting Started|Getting-Started-With-MWC:-Links-and-Resources]]
 <details>
   <summary>Sending Guides</summary>
