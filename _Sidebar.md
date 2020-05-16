@@ -31,24 +31,6 @@
 
 
 <details>
-  <summary>Technology</summary>
-
-* [MWC Whitepaper](https://github.com/mwcproject/docs/blob/master/whitepaper.pdf)
-* [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
-* [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
-* [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
-* [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
-* [Cuckoo](https://github.com/tromp/cuckoo)
-</details>
-
-<details>
-  <summary>Contributing</summary>
-
-* [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
-* [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
-</details>
-
-<details>
   <summary>Restore from Seed / Troubleshooting</summary>
 * [Restore a QT Wallet from Seed](guides/restore_from_seed_qt-wallet.md)
 * [Restore a CLI Wallet from Seed](guides/restore_from_seed_cli-wallet.md)
@@ -70,6 +52,25 @@
 * [Build, Configuring, and Running the Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
 * [Solomining Setup](https://www.mwc.mw/mimble-wimble-coin-articles/how-to-solo-mine-the-mimblewimblecoin)
 
+</details>
+
+
+<details>
+  <summary>Technology</summary>
+
+* [MWC Whitepaper](https://github.com/mwcproject/docs/blob/master/whitepaper.pdf)
+* [Andrew Poelstra's update](https://download.wpsoftware.net/bitcoin/wizardry/mimblewimble.pdf)
+* [MWC & MimbleWimble](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md)
+* [Roadmap](https://github.com/mwcproject/mwc-node/blob/master/doc/roadmap.md)
+* [Proof Of Work](https://github.com/mwcproject/mwc-node/blob/master/doc/pow/pow.md)
+* [Cuckoo](https://github.com/tromp/cuckoo)
+</details>
+
+<details>
+  <summary>Contributing</summary>
+
+* [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
+* [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
 </details>
 
 <details>
