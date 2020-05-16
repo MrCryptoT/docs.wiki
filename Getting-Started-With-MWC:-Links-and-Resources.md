@@ -6,7 +6,6 @@ If you are using the QT Wallet the relevant detailed Guides are all you should n
 * [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
 * [Wallet User Guide/Full Documentation](wallet-user-guide)
-* [How to mine MWC](how-to-mine-MWC)
 
 ## Detailed Guides: 
 
