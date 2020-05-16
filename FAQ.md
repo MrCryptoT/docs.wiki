@@ -43,7 +43,7 @@ See the [official Webpage's Download Section](https://www.mwc.mw/downloads).
 ## Money and Monetary Supply
 
 #### What is MWC's monetary policy regarding emission rate and block rewards?
-https://github.com/mimblewimble/docs/wiki/Monetary-Policy
+https://www.mwc.mw/mimble-wimble-coin-articles/emission-rate-changes
 
 #### Is there an ICO?
 No.
