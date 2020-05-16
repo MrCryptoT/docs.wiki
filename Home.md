@@ -1,5 +1,6 @@
 # Welcome to the MWC Wiki!
-If you are new here, check [how to get started](Getting-Started-With-MWC%3A-Links-and-Resources)
+If you are new here, check the [how to get started](Getting-Started-With-MWC%3A-Links-and-Resources) Page it contains many helpfull Guides! 
+
 # MWC
 
 MWC is an in-progress implementation of the MimbleWimble protocol. Many characteristics are still undefined but the following constitutes the first set of choices:
