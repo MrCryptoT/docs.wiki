@@ -45,9 +45,6 @@ See the [official Webpage's Download Section](https://www.mwc.mw/downloads).
 #### What is MWC's monetary policy regarding emission rate and block rewards?
 https://github.com/mimblewimble/docs/wiki/Monetary-Policy
 
-#### What are the fees and how do they work?
-https://github.com/mimblewimble/MWC/wiki/fees-mining
-
 #### Is there an ICO?
 No.
 
