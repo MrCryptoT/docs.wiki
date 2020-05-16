@@ -31,7 +31,7 @@ To follow this tutorial, you will need the following:
         https://ngrok.com/download
   <br />
 
-  ![ngrokdls](/static/img/ngrokdl.png "Ngrok Download Page")    
+  ![ngrokdls](https://github.com/mwcproject/docs/blob/master/static/img/ngrokdl.png "Ngrok Download Page")    
 
 <br />
 <br />
@@ -39,7 +39,7 @@ To follow this tutorial, you will need the following:
 
 - **Extract the zip file, and double-click on _ngrok.exe_.**  
   
-  ![extractlauchngrok](/static/img/ngrokextracted.png "Double-Click on ngrok.exe")  
+  ![extractlauchngrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrokextracted.png "Double-Click on ngrok.exe")  
 
 
 <br />
@@ -49,7 +49,7 @@ To follow this tutorial, you will need the following:
 
 - **Then click on ```run``` to launch Ngrok.**    
   
-  ![warnlaunchngrok](/static/img/ngrokrun.png "Click on Run")  
+  ![warnlaunchngrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrokrun.png "Click on Run")  
 
 
 <br />
@@ -58,7 +58,7 @@ To follow this tutorial, you will need the following:
 
 - **Ngrok have been welly launched as we can see below.**
 
-  ![clingrok](/static/img/ngrokstart.png "The ngrok Terminal ")  
+  ![clingrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrokstart.png "The ngrok Terminal ")  
 
 <br />
 <br />
@@ -73,7 +73,7 @@ To follow this tutorial, you will need the following:
 
         ./ngrok http 3415  
 
-  ![ngrok](/static/img/ngrok3415.png "Type ngrok http 3415")  
+  ![ngrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrok3415.png "Type ngrok http 3415")  
 
 <br />
 <br />
@@ -86,7 +86,7 @@ To follow this tutorial, you will need the following:
 
     > **You have a demonstation with image on how to receive MWC with HTTP(S) ngrok address just [here](/Receive_via_ngrok.md#receive-via-http-with-ngrok) !**    
 
-  ![startlisten](/static/img/ngrokpanel.png "Panel of your https link which is expire in 8 hours")
+  ![startlisten](https://github.com/mwcproject/docs/blob/master/static/img/ngrokpanel.png "Panel of your https link which is expire in 8 hours")
 
 <br />
 <br />
@@ -102,7 +102,7 @@ To follow this tutorial, you will need the following:
   
   - By default, the HTTP listener is disabled, as you can see below.
   
-  ![httpdisable](/static/img/gui1.png "HTTP listener offline")  
+  ![httpdisable](https://github.com/mwcproject/docs/blob/master/static/img/gui1.png "HTTP listener offline")  
   
   <br />
   <br /> 
@@ -110,7 +110,7 @@ To follow this tutorial, you will need the following:
   
   - To enable the HTTP listener click the gear Icon at the Top right of your Wallet, then click on `listeners` to get into the "listener" Page.
   
-   ![settings](/static/img/gui2.png "Listener Page")  
+   ![settings](https://github.com/mwcproject/docs/blob/master/static/img/gui2.png "Listener Page")  
    
    <br />
    <br /> 
@@ -118,7 +118,7 @@ To follow this tutorial, you will need the following:
    
   - Then click on _**Configure**_ to set-up the HTTP listener as we can see below.
   
-  ![configure](/static/img/gui3.png "Configure HTTP listener")
+  ![configure](https://github.com/mwcproject/docs/blob/master/static/img/gui3.png "Configure HTTP listener")
   
   <br />
   <br /> 
@@ -129,7 +129,7 @@ To follow this tutorial, you will need the following:
   - Make sure to edit the _**Listening Address**_ to `127.0.0.1:3415`, then you can click on _**Apply**_.
   > Note that if you use the ip:port address instead of ngrok address, you will need to set this to `0.0.0.0:3415`
 
-  ![enable](/static/img/gui4.png "FOREIGN API LISTENER")  
+  ![enable](https://github.com/mwcproject/docs/blob/master/static/img/gui4.png "FOREIGN API LISTENER")  
   
   <br />
   <br /> 
@@ -137,7 +137,7 @@ To follow this tutorial, you will need the following:
 
   - A warning pop-up, click on _**Continue**_ then the wallet will restart.
     
-  ![warning](/static/img/gui5.png "Warning pop-up")  
+  ![warning](https://github.com/mwcproject/docs/blob/master/static/img/gui5.png "Warning pop-up")  
   
   <br />
   <br /> 
@@ -145,7 +145,7 @@ To follow this tutorial, you will need the following:
 
   - As we can see below, the HTTP listener is now _**Online**_.
   
-   ![withdrawal](/static/img/gui6.png "withdrawal")
+   ![withdrawal](https://github.com/mwcproject/docs/blob/master/static/img/gui6.png "withdrawal")
    
   <br /> 
   <br /> 
@@ -161,7 +161,7 @@ To follow this tutorial, you will need the following:
 
         ./ngrok http 3415  
 
-![runngrok](/static/img/gui7.png "run ngrok")
+![runngrok](https://github.com/mwcproject/docs/blob/master/static/img/gui7.png "run ngrok")
 
   <br />
   <br /> 
@@ -173,7 +173,7 @@ To follow this tutorial, you will need the following:
    > Make sure to have the MWC wallet and ngrok open and running. Note that a typical ngrok address for withdrawal is : https://xxxxxx.ngrok.io
    
 
-![request](/static/img/gui8.png "ngrok address for withdrawal")
+![request](https://github.com/mwcproject/docs/blob/master/static/img/gui8.png "ngrok address for withdrawal")
 
   <br />
   <br /> 
@@ -182,7 +182,7 @@ To follow this tutorial, you will need the following:
 
 - Once the payement is sent, you will have a pop-up confirming that you received a payement, but at this step **the transaction still ```UNCONFIRMED``` and it's in ```AWAITING CONFIRMATION``` as you can see below :**
 
-![popupreceived](/static/img/gui9.png "Received transaction")
+![popupreceived](https://github.com/mwcproject/docs/blob/master/static/img/gui9.png "Received transaction")
 
 
   <br />
@@ -192,7 +192,7 @@ To follow this tutorial, you will need the following:
 
 - **To check the current status of the transaction go in the _Transaction_ tab. As we saw before the transaction still have no confirmation yet, you will need at least to wait 2 min to see it as confirmed.**
 
-![unconfirmed](/static/img/gui10.png "Unconfirmed")
+![unconfirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui10.png "Unconfirmed")
 
   <br />
   <br /> 
@@ -201,7 +201,7 @@ To follow this tutorial, you will need the following:
 
 - **Once the transaction is confirmed you need to wait for enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
 
-![confirmed](/static/img/gui11.png "awaiting confirmations")
+![confirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui11.png "awaiting confirmations")
 
   <br />
   <br /> 
@@ -210,7 +210,7 @@ To follow this tutorial, you will need the following:
 
 - **Once 10 confirmations (10 minutes) are reached, you can spend it directly after**.   
 
-![+10confirmation](/static/img/gui12.png "+10 confirmations")
+![+10confirmation](https://github.com/mwcproject/docs/blob/master/static/img/gui12.png "+10 confirmations")
 
 
 
