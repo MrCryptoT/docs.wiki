@@ -29,7 +29,7 @@ To follow this tutorial, you will need the following:
   
   - By default, the HTTP listener is disabled, as you can see below.
   
-  ![httpdisable](/static/img/gui1.png "HTTP listener offline")  
+  ![httpdisable](https://github.com/mwcproject/docs/static/img/gui1.png "HTTP listener offline")  
   
   <br />
   <br /> 
@@ -37,7 +37,7 @@ To follow this tutorial, you will need the following:
   
   - To enable the HTTP listener click the gear Icon at the Top right of your Wallet, then click on `listeners` to get into the "listener" Page.
   
-   ![settings](/static/img/gui2.png "listener Page")  
+   ![settings](https://github.com/mwcproject/docs/static/img/gui2.png "listener Page")  
    
    <br />
    <br /> 
@@ -45,7 +45,7 @@ To follow this tutorial, you will need the following:
    
   - Then click on _**Configure**_ to set-up the HTTP listener as we can see below.
   
-  ![configure](/static/img/gui3.png "Configure HTTP listener")
+  ![configure](https://github.com/mwcproject/docs/static/img/gui3.png "Configure HTTP listener")
   
   <br />
   <br /> 
@@ -55,7 +55,7 @@ To follow this tutorial, you will need the following:
   
   - Make sure to edit the _**Listening Address**_ to `0.0.0.0:3415`, then you can click on _**Apply**_.
 
-  ![enable](/static/img/apilistenerconfig.png "FOREIGN API LISTENER")  
+  ![enable](https://github.com/mwcproject/docs/static/img/apilistenerconfig.png "FOREIGN API LISTENER")  
   
   <br />
   <br /> 
@@ -63,7 +63,7 @@ To follow this tutorial, you will need the following:
 
   - A warning pop-up, click on _**Continue**_ then the wallet will restart.
     
-  ![warning](/static/img/gui5.png "Warning pop-up")  
+  ![warning](https://github.com/mwcproject/docs/static/img/gui5.png "Warning pop-up")  
   
   <br />
   <br /> 
@@ -71,7 +71,7 @@ To follow this tutorial, you will need the following:
 
   - As we can see below, the HTTP listener is now _**Online**_.
   
-   ![withdrawal](/static/img/gui6.png "withdrawal")
+   ![withdrawal](https://github.com/mwcproject/docs/static/img/gui6.png "withdrawal")
    
   <br /> 
   <br /> 
@@ -83,7 +83,7 @@ Visit http://myip.is and note down your IP address displayed on the Webpage, an 
 
 
 
-![RouterAddress](/static/img/myipis1.png "Myip.is Router IP Address")
+![RouterAddress](https://github.com/mwcproject/docs/static/img/myipis1.png "Myip.is Router IP Address")
 
   <br />
   <br /> 
@@ -103,7 +103,7 @@ Make sure to have the MWC wallet open and running. An Example Address would be  
 
 - Once the payement is sent, you will have a pop-up confirming that you received a payement, but at this step **the transaction still ```UNCONFIRMED``` and it's in ```AWAITING CONFIRMATION``` as you can see below :**
 
-![popupreceived](/static/img/gui9.png "Received transaction")
+![popupreceived](https://github.com/mwcproject/docs/static/img/gui9.png "Received transaction")
 
 
   <br />
@@ -113,7 +113,7 @@ Make sure to have the MWC wallet open and running. An Example Address would be  
 
 - **To check the current status of the transaction go in the _Transaction_ tab. As we saw before the transaction still have no confirmation yet, you will need at least to wait 2 min to see it as confirmed.**
 
-![unconfirmed](/static/img/gui10.png "Unconfirmed")
+![unconfirmed](https://github.com/mwcproject/docs/static/img/gui10.png "Unconfirmed")
 
   <br />
   <br /> 
@@ -122,7 +122,7 @@ Make sure to have the MWC wallet open and running. An Example Address would be  
 
 - **Once the transaction is confirmed and so received, the recipient needs to wait enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
 
-![confirmed](/static/img/gui11.png "awaiting confirmations")
+![confirmed](https://github.com/mwcproject/docs/static/img/gui11.png "awaiting confirmations")
 
   <br />
   <br /> 
@@ -131,7 +131,7 @@ Make sure to have the MWC wallet open and running. An Example Address would be  
 
 - **Once 10 confirmations (10 minutes) are reached, the recipient received his fund and can spend it directly after**.   
 
-![+10confirmation](/static/img/gui12.png "+10 confirmations")
+![+10confirmation](https://github.com/mwcproject/docs/static/img/gui12.png "+10 confirmations")
 
 
 
