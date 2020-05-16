@@ -65,7 +65,7 @@ Current Information can be found [On the Webpage's Airdrop Section](https://www.
 ## Mining
 
 #### What are the requirements for mining?
-- A GPU with >8 GB of very fast DRAM is the best bet, like the 1080TI. A perfect C31 Solver would have access to 20 GB of Ram according to Looliedieb, through creative tricks GPU's with >8GB Ram can mine C31 with good Fidelity.
+- A GPU with >8 GB of very fast DRAM is the best bet, like the 1080TI. A perfect C31 Solver would have access to 20 GB of Ram according to lolliedieb, through creative tricks GPU's with >8GB Ram can mine C31 with good Fidelity.
 
 #### How does mining work?
 - https://github.com/mwcproject/docs/wiki/how-to-mine-MWC
