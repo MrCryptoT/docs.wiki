@@ -12,7 +12,7 @@ If you are using the QT Wallet the relevant detailed Guides are all you should n
 ### Receiving Funds
 
 * [Receive over HTTP (NGrok) using the QT Wallet](https://github.com/mwcproject/docs/blob/master/guides/receive_http_ngrok_qt-wallet.md)
-* [Receive over HTTP (Port Forwarding) using the QT Wallet](https://github.com/mwcproject/docs/blob/master/guides/receive_http_port_forwarding_qt-wallet.md)
+* [Receive over HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
 * [Receive over HTTP (NGrok) using the CLI Wallet](https://github.com/mwcproject/docs/blob/master/guides/receive_http_ngrok_cli-wallet.md)
 * [Receive over Files using the QT Wallet](Receive-via-Files-using-a-QT-Wallet)
 * [Receive over Files using the CLI Wallet](https://github.com/mwcproject/docs/blob/master/guides/receive_file_cli-wallet.md)
