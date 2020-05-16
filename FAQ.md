@@ -142,7 +142,7 @@ Check that any firewalls set up on your device are letting through connections a
 After you’ve successfully mined your block, another 1000 blocks need to be found in order for your coinbase to mature. Prior to this occurring, the outputs cannot be spent.
 
 ### I have only mined, but my wallet balance is 2880.016. Where did the 0.016 MWCs come from?
-These are transaction fees. You get paid for including a transaction into a block that you have successfully mined. If you run `MWC wallet outputs` you will see for which block that was, and can also check it on one of the block explorers.
+These are transaction fees. You get paid for including a transaction into a block that you have successfully mined. If you run `mwc-wallet outputs` you will see for which block that was, and can also check it on one of the block explorers.
 
 
 ## Privacy and Security
