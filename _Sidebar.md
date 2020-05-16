@@ -41,10 +41,12 @@
 * [Cuckoo](https://github.com/tromp/cuckoo)
 </details>
 
+<details>
+  <summary>Contributing</summary>
 
-Contributing
-- [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
-- [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
+* [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
+* [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
+</details>
 
 **Misc**
 - [[FAQ|FAQ]]
