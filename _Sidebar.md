@@ -14,7 +14,6 @@
 
 **Contributing**
 - [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
-- [Code Structure](https://github.com/mwcproject/mwc-node/blob/master/doc/code_structure.md)
 - [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
 
 **Misc**
