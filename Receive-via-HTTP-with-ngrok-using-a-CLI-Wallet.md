@@ -32,7 +32,7 @@ To follow this tutorial, you will need the following:
         https://ngrok.com/download
   <br />
 
-  ![ngrokdls](/static/img/ngrokdl.png "Ngrok Download Page")    
+  ![ngrokdls](https://github.com/mwcproject/docs/blob/master/static/img/ngrokdl.png "Ngrok Download Page")    
 
 <br />
 <br />
@@ -40,7 +40,7 @@ To follow this tutorial, you will need the following:
 
 - **Extract the zip file, and double-click on _ngrok.exe_.**  
   
-  ![extractlauchngrok](/static/img/ngrokextracted.png "Double-Click on ngrok.exe")  
+  ![extractlauchngrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrokextracted.png "Double-Click on ngrok.exe")  
 
 
 <br />
@@ -50,7 +50,7 @@ To follow this tutorial, you will need the following:
 
 - **Then click on ```run``` to launch Ngrok.**    
   
-  ![warnlaunchngrok](/static/img/ngrokrun.png "Click on Run")  
+  ![warnlaunchngrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrokrun.png "Click on Run")  
 
 
 <br />
@@ -59,7 +59,7 @@ To follow this tutorial, you will need the following:
 
 - **Ngrok have been welly launched as we can see below.**
 
-  ![clingrok](/static/img/ngrokstart.png "The ngrok Terminal ")  
+  ![clingrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrokstart.png "The ngrok Terminal ")  
 
 <br />
 <br />
@@ -74,7 +74,7 @@ To follow this tutorial, you will need the following:
 
         ./ngrok http 3415  
 
-  ![ngrok](/static/img/ngrok3415.png "Type ngrok http 3415")  
+  ![ngrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrok3415.png "Type ngrok http 3415")  
 
 <br />
 <br />
@@ -87,7 +87,7 @@ To follow this tutorial, you will need the following:
 
     > **You have a demonstation with image on how to receive MWC with HTTP(S) ngrok address just [here](/Receive_via_ngrok.md#receive-via-http-with-ngrok) !**    
 
-  ![startlisten](/static/img/ngrokpanel.png "Panel of your https link which is expire in 8 hours")
+  ![startlisten](https://github.com/mwcproject/docs/blob/master/static/img/ngrokpanel.png "Panel of your https link which is expire in 8 hours")
 
 <br />
 <br />
@@ -100,7 +100,7 @@ To follow this tutorial, you will need the following:
   
   - Extract `mwc.exe` and `mwc-wallet.exe`.
   
-  ![extract](/static/img/ngrok1.png "Extract `mwc.exe` and `mwc-wallet.exe`")  
+  ![extract](https://github.com/mwcproject/docs/blob/master/static/img/ngrok1.png "Extract `mwc.exe` and `mwc-wallet.exe`")  
   
   <br />
   <br /> 
@@ -108,7 +108,7 @@ To follow this tutorial, you will need the following:
   
   - Create a folder named `mwc_base` and move the file named `mwc.exe`,`mwc-wallet.exe`,`ngrok.exe` and `cmd.bat` into the new folder created.
   
-   ![mwc_base](/static/img/ngrok2.png "folder `mwc_base`")  
+   ![mwc_base](https://github.com/mwcproject/docs/blob/master/static/img/ngrok2.png "folder `mwc_base`")  
    
    <br />
    <br /> 
@@ -117,7 +117,7 @@ To follow this tutorial, you will need the following:
   - Double click on `mwc.exe`to start the node.
   > Note that you will need to let the node fully sync the blockchain to check your balance after received your withdrawal. Also let this terminal open and running during the whole withdrawal process
   
-  ![node](/static/img/ngrok3.png "run the node")
+  ![node](https://github.com/mwcproject/docs/blob/master/static/img/ngrok3.png "run the node")
   
   <br />
   <br /> 
@@ -129,7 +129,7 @@ To follow this tutorial, you will need the following:
     ngrok http 3415
   
 
-  ![ngrok](/static/img/ngrok4.png "run ngrok")  
+  ![ngrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrok4.png "run ngrok")  
   
   <br />
   <br /> 
@@ -142,7 +142,7 @@ To follow this tutorial, you will need the following:
        
   > Note if you didn't have the mwc-wallet before, you need to recover wallet ( `mwc-wallet init -r` ) or create new wallet ( `mwc-wallet init` )
   
-  ![mwc-wallet](/static/img/ngrok5.png "run mwc-wallet")  
+  ![mwc-wallet](https://github.com/mwcproject/docs/blob/master/static/img/ngrok5.png "run mwc-wallet")  
   
   <br />
   <br /> 
@@ -151,7 +151,7 @@ To follow this tutorial, you will need the following:
   - Once you have the `node`, `mwc-wallet` and `ngrok` running, you can make your withdrawal with the ngrok address that you can find on the ngrok terminal as we can see below.
   > Note that a typical ngrok address for withdrawal is : `https://xxxxxx.ngrok.io`
   
-   ![withdrawal](/static/img/ngrokaddress.png "withdrawal")
+   ![withdrawal](https://github.com/mwcproject/docs/blob/master/static/img/ngrokaddress.png "withdrawal")
    
   <br /> 
   <br /> 
@@ -163,7 +163,7 @@ To follow this tutorial, you will need the following:
    
   > The recipient needs **to wait at least 2 minutes to see the transactions status switches to ```AWAITING CONFIRMATION```.**
   
-  ![unconfirmed](/static/img/ngrok6.png "unconfirmed")
+  ![unconfirmed](https://github.com/mwcproject/docs/blob/master/static/img/ngrok6.png "unconfirmed")
   
   <br />
   <br /> 
@@ -171,7 +171,7 @@ To follow this tutorial, you will need the following:
 
 - **Once the transaction is confirmed and so received, the recipient needs to wait enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
 
-![confirmed](/static/img/ngrok7.png "confirmed")
+![confirmed](https://github.com/mwcproject/docs/blob/master/static/img/ngrok7.png "confirmed")
 
   <br />
   <br /> 
@@ -180,4 +180,4 @@ To follow this tutorial, you will need the following:
 
 - **Once 10 confirmations (10 minutes) are reached, the recipient received his fund and can spend it directly after**.   
 
-![+10confirmation](/static/img/ngrok8.png "+10 confirmations")
+![+10confirmation](https://github.com/mwcproject/docs/blob/master/static/img/ngrok8.png "+10 confirmations")
