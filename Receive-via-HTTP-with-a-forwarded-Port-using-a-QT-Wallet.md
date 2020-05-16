@@ -29,7 +29,7 @@ To follow this tutorial, you will need the following:
   
   - By default, the HTTP listener is disabled, as you can see below.
   
-  ![httpdisable](https://github.com/mwcproject/docs/static/img/gui1.png "HTTP listener offline")  
+  [httpdisable](https://github.com/mwcproject/docs/static/img/gui1.png "HTTP listener offline")  
   
   <br />
   <br /> 
@@ -37,7 +37,7 @@ To follow this tutorial, you will need the following:
   
   - To enable the HTTP listener click the gear Icon at the Top right of your Wallet, then click on `listeners` to get into the "listener" Page.
   
-   ![settings](https://github.com/mwcproject/docs/static/img/gui2.png "listener Page")  
+   [settings](https://github.com/mwcproject/docs/static/img/gui2.png "listener Page")  
    
    <br />
    <br /> 
