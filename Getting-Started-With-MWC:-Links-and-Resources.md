@@ -1,7 +1,7 @@
 ## Get started
 If you are using the QT Wallet the relevant detailed Guides are all you should need to get started.
 
-## Starter Guides (CLI Related)
+## Starter Guides 
 * [How to run a MWC Node](how-to-run-a-MWC-Node)
 * [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
