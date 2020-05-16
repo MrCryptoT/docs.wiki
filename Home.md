@@ -13,7 +13,7 @@ MWC is an in-progress implementation of the MimbleWimble protocol. Many characte
   * Transaction fees are based on the number of Outputs created/destroyed and total transaction size.
   * Smooth curve for difficulty adjustments.
 
-To learn more, read our [Introduction to MimbleWimble and MWC](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md) or check out the [FAQ](https://github.com/mwcproject/docs/wiki/FAQ).
+To learn more, read our [Introduction to MimbleWimble and MWC](https://github.com/mwcproject/mwc-node/blob/master/doc/intro.md) or check out the [FAQ](FAQ).
 
 ## Contributing
 
