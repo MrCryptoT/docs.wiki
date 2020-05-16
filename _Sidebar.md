@@ -48,5 +48,38 @@
 * [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
 </details>
 
-**Misc**
-- [[FAQ|FAQ]]
+<details>
+  <summary>Restore from Seed / Troubleshooting</summary>
+* [Restore a QT Wallet from Seed](guides/restore_from_seed_qt-wallet.md)
+* [Restore a CLI Wallet from Seed](guides/restore_from_seed_cli-wallet.md)
+
+</details>
+
+<details>
+  <summary>Managing Funds</summary>
+
+* [Create/Manage Instances QT Wallet](guides/create_Instance_qt-wallet.md)
+* [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
+* [Claim HODL Rewards](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/hodl_claims.md)
+* [Lock Outputs to prevent spending](guides/manage_locked_funds.md)
+</details>
+
+<details>
+  <summary>Node Management</summary>
+
+* [Build, Configuring, and Running the Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
+* [Solomining Setup](https://www.mwc.mw/mimble-wimble-coin-articles/how-to-solo-mine-the-mimblewimblecoin)
+
+</details>
+
+<details>
+  <summary>Miscellaneous</summary>
+
+* [[FAQ|FAQ]]
+* [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
+
+</details>
+
+
+
+
