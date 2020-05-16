@@ -51,9 +51,6 @@ https://github.com/mimblewimble/MWC/wiki/fees-mining
 #### Is there an ICO?
 No.
 
-#### Is there a founders' treasury?
-No.
-
 #### Is there a pre-mine?
 Yes.
 
