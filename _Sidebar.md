@@ -1,10 +1,5 @@
 **Basics**
 - [[Getting Started|Getting-Started-With-MWC:-Links-and-Resources]]
-- Detailed Documentation
-    - [[Full Wallet Documentation|Wallet-User-Guide]]
-    - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
-
-
 <details>
   <summary>Sending Guides</summary>
 
@@ -25,6 +20,12 @@
 * [Receive over Files using the CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
 * [Receive over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 </details>
+
+- Detailed Documentation
+    - [[Full Wallet Documentation|Wallet-User-Guide]]
+    - [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
+
+
 
 
 **Technology**
