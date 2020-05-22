@@ -26,6 +26,7 @@
 
 * [[Full Wallet Documentation|Wallet-User-Guide]]
 * [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
+* [Wallet API Documentation](https://mwcproject.github.io/grin_wallet_api/trait.OwnerRpc.html)
 </details>
 
 
